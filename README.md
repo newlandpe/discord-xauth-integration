@@ -1,6 +1,4 @@
-<img src=".github/logo.png" align="right" width="128" alt="XAuth logo">
-
-# Discord XAuth Integration Bot
+# <img src=".github/logo.png" align="right" width="128" alt="XAuth logo">Discord XAuth Integration Bot
 
 [![License: CSSM Unlimited License v2.0](https://img.shields.io/badge/License-CSSM%20Unlimited%20License%20v2.0-blue.svg?logo=opensourceinitiative)](LICENSE)
 
